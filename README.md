@@ -1,1 +1,1 @@
-# Smart-Hospital-Management-System
+#MediSphere - Smart Hospital Management System

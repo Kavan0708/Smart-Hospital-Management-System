@@ -1,0 +1,6 @@
+{
+    "email": true,
+    "sms": false,
+    "whatsapp": true,
+    "alertThreshold": 75
+}

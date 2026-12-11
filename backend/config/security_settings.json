@@ -1,0 +1,7 @@
+{
+    "jwtExpiry": 12,
+    "passwordPolicy": "High",
+    "loginAttempts": 3,
+    "twoFactor": false,
+    "sessionTimeout": 30
+}

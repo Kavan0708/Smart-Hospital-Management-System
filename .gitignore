@@ -1,0 +1,14 @@
+backend/config/email_config.php
+.env
+uploads/
+email_log*
+_pycache_/
+*.pyc
+backend/config/email_config.php
+backend/uploads/
+backend/ai_service/medical_imaging/uploads/
+uploads/
+email_log*
+.env
+*.pyc
+_pycache_/
